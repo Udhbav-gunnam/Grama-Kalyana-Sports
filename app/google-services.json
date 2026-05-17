@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1095710075706",
+    "project_id": "grama-kalyana-sports-57928",
+    "storage_bucket": "grama-kalyana-sports-57928.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1095710075706:android:4579cd050770ba8dfefe03",
+        "android_client_info": {
+          "package_name": "com.gramakalyana.sports"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDI9ldSSaisv2_KbVd2d73fgTpfdioawFo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
